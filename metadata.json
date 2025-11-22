@@ -1,0 +1,5 @@
+{
+  "name": "ConvertiPro - Convertitore Immagini",
+  "description": "Un'applicazione moderna e veloce per convertire e ridimensionare immagini direttamente nel browser. Supporta WebP, AVIF, PNG, JPG e offre controlli di qualità e dimensione.",
+  "requestFramePermissions": []
+}
